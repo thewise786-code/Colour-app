@@ -1,0 +1,6 @@
+{
+  "name": "Tiny Crayon Club",
+  "description": "An original offline coloring and creative drawing club for kids ages 2-8 with Tap Fill, Free Draw, 20 original vector drawings, and gentle sound cues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

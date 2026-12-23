@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Tiny Crayon Club</string>
+    <string name="mascot_name">Crayo</string>
+    <string name="splash_tagline">Draw, tap &amp; play!</string>
+    <string name="splash_start">Play</string>
+
+    <string name="profiles_title">Who is drawing?</string>
+    <string name="profiles_add">New Artist</string>
+    <string name="profiles_name_hint">Artist name</string>
+    <string name="profiles_save">Save</string>
+    <string name="profiles_cancel">Cancel</string>
+    <string name="profiles_pick_color">Pick a buddy color</string>
+    <string name="profiles_delete_title">Remove profile?</string>
+    <string name="profiles_delete_message">This removes the artist profile and its saved pictures from this device.</string>
+    <string name="profiles_delete">Remove</string>
+
+    <string name="home_greeting">Hi, %1$s!</string>
+    <string name="home_subtitle">Pick a fun way to create</string>
+    <string name="mode_tap_fill">Tap Fill</string>
+    <string name="mode_tap_fill_desc">Tap to splash color inside lines</string>
+    <string name="mode_free_draw">Free Draw</string>
+    <string name="mode_free_draw_desc">Blank canvas with smooth brushes</string>
+    <string name="mode_my_artwork">My Artwork</string>
+    <string name="mode_my_artwork_desc">See &amp; finish saved pictures</string>
+    <string name="home_badge_pictures">20 pictures</string>
+    <string name="home_badge_saved">%1$d saved</string>
+    <string name="home_badge_blank">Blank pad</string>
+    <string name="home_switch_profile">Switch child profile</string>
+    <string name="home_sound_on">Sound is on</string>
+    <string name="home_sound_off">Sound is off</string>
+    <string name="home_parent_hint">Next stages: Color Studio, Glow Pen, Color by Number, Learning Games &amp; Parent Area</string>
+
+    <string name="gallery_title">Pick a Picture</string>
+    <string name="gallery_all">All</string>
+    <string name="gallery_animals">Animals</string>
+    <string name="gallery_vehicles">Vehicles</string>
+    <string name="gallery_fruit">Fruit</string>
+    <string name="gallery_letters">Letters</string>
+    <string name="gallery_numbers">Numbers</string>
+    <string name="gallery_shapes">Shapes</string>
+    <string name="gallery_started">Started</string>
+
+    <string name="canvas_back">Back</string>
+    <string name="canvas_undo">Undo</string>
+    <string name="canvas_redo">Redo</string>
+    <string name="canvas_eraser">Eraser</string>
+    <string name="canvas_brush">Brush</string>
+    <string name="canvas_clear">Clear</string>
+    <string name="canvas_save">Save</string>
+    <string name="canvas_zoom_reset">Reset zoom</string>
+    <string name="canvas_saved_toast">Saved to My Artwork!</string>
+    <string name="canvas_autosaved">Saved</string>
+    <string name="canvas_clear_title">Clear picture?</string>
+    <string name="canvas_clear_message">Start fresh with a clean white page?</string>
+    <string name="canvas_clear_confirm">Clear</string>
+    <string name="canvas_clear_cancel">Keep it</string>
+    <string name="canvas_brush_small">Small brush</string>
+    <string name="canvas_brush_medium">Medium brush</string>
+    <string name="canvas_brush_large">Big brush</string>
+    <string name="canvas_brush_jumbo">Jumbo brush</string>
+    <string name="canvas_color_selected">%1$s selected</string>
+    <string name="canvas_tap_region_hint">Tap a white spot to fill!</string>
+    <string name="canvas_free_draw_title">Free Draw</string>
+    <string name="canvas_yay_done">Yay! All colored!</string>
+    <string name="canvas_progress">%1$d / %2$d</string>
+
+    <string name="artwork_title">My Artwork</string>
+    <string name="artwork_empty_title">Ready to paint!</string>
+    <string name="artwork_empty_subtitle">Color a picture or draw freely and it will appear right here.</string>
+    <string name="artwork_start_fill">Try Tap Fill</string>
+    <string name="artwork_start_draw">Try Free Draw</string>
+    <string name="artwork_delete_title">Delete artwork?</string>
+    <string name="artwork_delete_message">This will remove the saved picture from this device.</string>
+    <string name="artwork_delete">Delete</string>
+    <string name="artwork_open">Open</string>
+    <string name="artwork_tag_fill">Tap Fill</string>
+    <string name="artwork_tag_free">Free Draw</string>
+
+    <string name="cd_mascot">Crayo the happy crayon mascot</string>
+    <string name="cd_empty_easel">Blank painting easel with crayons and a smiling star</string>
+    <string name="cd_delete_artwork">Delete saved artwork</string>
+    <string name="cd_edit_profile">Edit profile</string>
+</resources>
